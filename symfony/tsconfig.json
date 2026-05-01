@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "allowJs": true,
+        "checkJs": true,
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "strict": true,
+        "esModuleInterop": true,
+        "jsx": "preserve",
+        "types": ["webpack-env"]
+    },
+    "include": [
+        "assets/**/*.ts",
+        "assets/**/*.vue",
+        "assets/**/*.d.ts"
+    ]
+}

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>User Details</title>
+    {{ encore_entry_link_tags('user-details') }}
+</head>
+<body>
+{# Vue app mounts here #}
+<div id="user-details" data-user-details="{{ userDetails|escape('html_attr') }}"></div>
+
+{# Include Encore Scripts #}
+{{  encore_entry_script_tags('user-details') }}
+</body>
+</html>

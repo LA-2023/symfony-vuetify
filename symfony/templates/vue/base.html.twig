@@ -1,0 +1,23 @@
+{# templates/base.html.twig #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>{% block title %}My Symfony + Vue App{% endblock %}</title>
+
+    {# Include Encore CSS (hashed filename) #}
+    {{ encore_entry_link_tags('app') }}
+</head>
+<body>
+{# Vue app mounts here #}
+<div id="app">
+    <vue-app>
+        {% block app_body %}{% endblock %}
+    </vue-app>
+</div>
+{# Include Encore JS (hashed filename) #}
+{{ encore_entry_script_tags('app') }}
+{% block javascripts %}{% endblock %}
+</body>
+</html>
